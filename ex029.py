@@ -1,0 +1,2 @@
+frase = input('Informe uma frase e descubra quantas vezes a letra "a" se repete ').upper()
+print('A letra "a" se repete',frase.count('A'),'vezes, a primeira letra "a" aparece no caractere número', frase.find('A'),'E o último no caractere', frase.rfind('A'))

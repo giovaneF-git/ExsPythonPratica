@@ -1,0 +1,5 @@
+n = float(input('Informe um número para descobrir sua tabuada '))
+print('A tabuada de soma de {} é:\n +1 = {} \n +2 = {} \n +3 = {} \n +4 = {} \n +5 = {} \n +6 = {} \n +7 = {} \n +8 = {} \n +9 = {} \n +10 = {} \n'.format(n, n+1, n+2, n+3, n+4, n+5, n+6, n+7, n+8, n+9, n+10))
+print('A tabuada de subtração de {} é:\n +1 = {} \n -2 = {} \n -3 = {} \n -4 = {} \n -5 = {} \n -6 = {} \n -7 = {} \n -8 = {} \n -9 = {} \n -10 = {} \n'.format(n, n-1, n-2, n-3, n-4, n-5, n-6, n-7, n-8, n-9, n-10))
+print('A tabuada de multiplicação de {} é:\n *1 = {} \n *2 = {} \n *3 = {} \n *4 = {} \n *5 = {} \n *6 = {} \n *7 = {} \n *8 = {} \n *9 = {} \n *10 = {} \n'.format(n, n*1, n*2, n*3, n*4, n*5, n*6, n*7, n*8, n*9, n*10))
+print('A tabuada de divisão de {} é:\n /1 = {} \n /2 = {:.1f} \n /3 = {:.1f} \n /4 = {:.1f} \n /5 = {:.1f} \n /6 = {:.1f} \n /7 = {:.1f} \n /8 = {:.1f} \n /9 = {:.1f} \n /10 = {:.1f} \n'.format(n, n/1, n/2, n/3, n/4, n/5, n/6, n/7, n/8, n/9, n/10))

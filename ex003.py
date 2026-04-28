@@ -1,0 +1,7 @@
+a = input('Digite algo e descubra informações sobre ')
+print('É somente em números?',a.isalnum())
+print('É somentre em letras?',a.isalpha())
+print('É somente em minúsculo?',a.islower())
+print('É somente em maiusculo?',a.isupper())
+print('É somente em números?',a.isnumeric())
+print('Qual o tipo da variável?',type(a))
